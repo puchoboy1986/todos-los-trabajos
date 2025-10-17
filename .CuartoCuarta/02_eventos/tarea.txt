@@ -1,0 +1,4 @@
+
+1 crear una pagina llamada producto.html
+2 crear un archivo de css llamado producto.css
+3 

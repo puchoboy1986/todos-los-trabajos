@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Lugar Favorito</title>
+    <style>
+        body {
+            background-color: #e0f7fa;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .ventana {
+            border: 2px solid #00838f;
+            border-radius: 10px;
+            margin: 20px;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: #004d40;
+        }
+
+        p {
+            color: #00796b;
+        }
+
+        .numero {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #006064;
+            margin-bottom: 10px;
+        }
+    </style>
+    <script>
+        window.onload = function() {
+            alert("¡Bienvenido a la página de mi lugar favorito!");
+        };
+
+        let nombre = prompt("¿Cuál es tu nombre?");
+        if (nombre) {
+            alert("¡Hola, " + nombre + "! Espero que disfrutes esta página.");
+        }
+    </script>
+</head>
+<body>
+
+    <div class="ventana">
+        <div class="numero">1. Título</div>
+        <h1>Mi Lugar Favorito: El Parque Central</h1>
+    </div>
+
+    <div class="ventana">
+        <div class="numero">2. Descripción</div>
+        <p>
+            El Parque Central es mi lugar favorito porque es un espacio lleno de vida, naturaleza y tranquilidad.
+            Me encanta caminar por sus senderos rodeados de árboles y escuchar el canto de los pájaros.
+            También disfruto sentarme en una banca a leer o simplemente observar el movimiento de la gente.
+            Es un lugar perfecto para relajarme después de un día ajetreado y reconectar conmigo mismo.
+        </p>
+    </div>
+
+    <div class="ventana">
+        <div class="numero">3. Imagen</div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Central_Park_New_York_City_New_York_23_crop.jpg/640px-Central_Park_New_York_City_New_York_23_crop.jpg" alt="Imagen del Parque Central" width="600">
+    </div>
+
+    <div class="ventana">
+        <div class="numero">4. Actividades</div>
+        <h2>Actividades que me gusta hacer allí:</h2>
+        <ul>
+            <li>Caminar por los senderos naturales</li>
+            <li>Leer un libro en una banca</li>
+            <li>Hacer picnic con amigos y familia</li>
+        </ul>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>mi lugar favorito alvaro</title>
+    <style>
+        body {
+            background-color: #e3f2fd; /* Azul claro */
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .ventana {
+            border: 2px solid #1565c0;
+            border-radius: 10px;
+            margin: 20px;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: #0d47a1;
+        }
+
+        p {
+            color: #1565c0;
+        }
+
+        .numero {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #1976d2;
+            margin-bottom: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        a {
+            display: block;
+            margin: 20px;
+            text-align: center;
+            font-weight: bold;
+            color: #0d47a1;
+            text-decoration: none;
+        }
+    </style>
+    <script>
+        window.onload = function() {
+            alert("¡Bienvenido a la página de mi lugar favorito!");
+        };
+
+        let nombre = prompt("¿Cuál es tu nombre?");
+        if (nombre) {
+            alert("¡Hola, " + nombre + "bienvenido a mi pagina");
+        }
+    </script>
+</head>
+<body>
+
+    <div class="ventana">
+        <div class="numero">1. Título</div>
+        <h1>Mi Lugar Favorito: mi pieza</h1>
+    </div>
+
+    <div class="ventana">
+        <div class="numero">2. Descripción</div>
+        <p>
+            La cancha es mi lugar favorito porque allí me siento libre, activo y feliz. Es donde 
+            juego con mis amigos, me esfuerzo al máximo y me divierto sin parar. Ya sea fútbol, 
+            básquet o solo correr, la energía que se vive en la cancha no se compara con nada. 
+            Es mi lugar para descargar, competir y pasarla bien.
+        </p>
+    </div>
+
+    <div class="ventana">
+        <div class="numero">3. Imagen</div>
+        <img src="cancha.jpg" alt="Cancha de fútbol">
+    </div>
+
+    <div class="ventana">
+        <div class="numero">4. Actividades</div>
+        <h2>Lo que hago en la cancha:</h2>
+        <ul>
+            <li>Jugar partidos con mis amigos 🥅</li>
+            <li>Practicar tiros al arco ⚽</li>
+            <li>Correr y entrenar 🏃‍♂️</li>
+        </ul>
+        <h1>Otras paginas las que puedes vistar:</h1>
+        <a href="index.html">Lugar Favorito de Tiago Videla</a>
+    </div>
+
+</body>
+</html>
